@@ -1,114 +1,594 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Héroes de Troya</title>
-  <link rel="stylesheet" href="estilos.css" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sabor Casero | Restaurante</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f5f1e9;
+    color: #292929;
+}
+
+header {
+    background: #702d20;
+    color: white;
+    padding: 22px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 32px;
+}
+
+nav {
+    background: #402019;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 12px;
+}
+
+nav button {
+    background: #e7a34b;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+nav button:hover {
+    background: white;
+}
+
+.seccion {
+    display: none;
+    padding: 25px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.seccion.activa {
+    display: block;
+}
+
+h2 {
+    color: #702d20;
+    margin-bottom: 20px;
+}
+
+.menu {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.producto {
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 3px 10px #0002;
+}
+
+.producto .emoji {
+    font-size: 55px;
+}
+
+.producto h3 {
+    margin: 10px;
+}
+
+.precio {
+    color: #22834c;
+    font-size: 20px;
+    font-weight: bold;
+    margin: 12px;
+}
+
+input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    margin: 8px 0;
+    width: 100%;
+}
+
+button {
+    cursor: pointer;
+}
+
+.agregar, .enviar {
+    background: #702d20;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 7px;
+    width: 100%;
+    margin-top: 10px;
+}
+
+.agregar:hover, .enviar:hover {
+    background: #a74a31;
+}
+
+.carrito, .pedido {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    margin-top: 25px;
+    box-shadow: 0 3px 10px #0002;
+}
+
+.item {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 0;
+    border-bottom: 1px solid #ddd;
+    gap: 10px;
+}
+
+.total {
+    text-align: right;
+    font-size: 23px;
+    color: #22834c;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.pedido {
+    border-left: 6px solid #e7a34b;
+    margin-bottom: 15px;
+}
+
+.estado {
+    display: inline-block;
+    background: #ffe3a6;
+    padding: 6px 10px;
+    border-radius: 6px;
+    margin: 10px 0;
+}
+
+.acciones {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-top: 10px;
+}
+
+.acciones button {
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    background: #702d20;
+    color: white;
+}
+
+.acciones button:hover {
+    background: #a74a31;
+}
+
+.vacio {
+    color: #777;
+    padding: 15px 0;
+}
+
+footer {
+    text-align: center;
+    background: #402019;
+    color: white;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+</style>
 </head>
+
 <body>
-  <div class="contenedor">
-    <header>
-      <h1>Héroes de Troya</h1>
-      <nav>
-        <ul>
-          <li><a href="#griegos">Griegos</a></li>
-          <li><a href="#troyanos">Troyanos</a></li>
-          <li><a href="#curiosidades">Curiosidades</a></li>
-        </ul>
-      </nav>
-    </header>
 
-    <section class="intro">
-      <h2>La Guerra de Troya</h2>
-      <p>La Guerra de Troya fue un conflicto legendario entre griegos y troyanos. Muchos héroes participaron de ambos lados, dejando una huella en la mitología.</p>
-    </section>
+<header>
+    <h1>🍔 SABOR CASERO</h1>
+    <p>Comida rica, fresca y hecha con amor</p>
+</header>
 
-    <section id="griegos">
-      <h2>Héroes Griegos</h2>
-      </article>
-      <article>
-        <h3>Aquiles</h3>
-        <img src="imagenes/aquiles.png" alt="aquiles" class="personajes-img">
-        <p>El más famoso de los guerreros griegos. Invulnerable salvo por su talón. Héroe de la Ilíada.</p>
-      </article>
-      <article>
-        <h3>Agamenon</h3>
-        <p>  jefe de la expedición, a quien se califica de «sumamente region</p>
-      </article>
-      <article>
-        <h3> Ayax </h3>
-        <p> hijo de Oileo </p>
-      </article>
-      <article>
-        <h3> Ayax </h3>
-        <p> hijo de Telamón </p>
-        </article>
-      <article>
-        <h3> Calcante </h3>
-        <p> idente de los griegos, que interpretaba los presagios divinos. </p>
-       </article>
-      <article>
-        <h3> Diomedes</h3>
-        <p> destacado guerrero, pero un tanto violento en los consejos. Hirió a Ares y después a Afrodita. </p>
-       </article>
-      <article>
-        <h3> Menelao </h3>
-        <p>hermano de Agamenón que aparece frecuentemente como persona ineficaz.</p>
-       </article>
-      <article>
-        <h3>Nestor</h3>
-        <p>el griego de más edad, pródigo en consejos.</p>
-        
-        
-      </article>
-      <article>
-        <h3>Odiseo</h3>
-        <p>Rey de Ítaca, conocido por su inteligencia. Creador del famoso caballo de Troya.</p>
-      </article>
-    </section>
+<nav>
+    <button onclick="mostrar('clientes')">🍽️ Menú / Clientes</button>
+    <button onclick="mostrar('cocina')">👨‍🍳 Cocina</button>
+    <button onclick="mostrar('atencion')">🧾 Atención / Caja</button>
+</nav>
 
-    <section id="troyanos">
-      <h2>Héroes Troyanos</h2>
-      <article>
-        <h3>Héctor</h3>
-        <p>Príncipe de Troya y gran defensor de la ciudad. Valiente y noble.</p>
-      </article>
-      <article> 
-        <h3>Paris</h3>
-        <p>Hermano de Héctor. Su decisión de llevarse a Helena desencadenó la guerra.</p>
-       </article>
-      <article>
-        <h3>Eneas</h3>
-        <p>hijo de Afrodita. Huyó del saqueo de Troya y, según la mitología latina, fundó Roma.</p>
-      </article>
-      <article>
-        <h3>Glauco</h3>
-        <p>aliado licio de Troya, que intercambió su armadura con la del griego Diomedes como símbolo de sus antiguos lazos de amistad y hospitalidad.</p>
-      </article>
-      <article>
-        <h3>Priamo</h3>
-        <p>rey de Troya. Le arrebató a Aquiles el cuerpo de su hijo Héctor y murió cuando cayó la ciudad.</p>
-      </article>
-      <article>
-        <h3> Sarpedon</h3>
-        <p>hijo de Zeus, muerto por Patroclo. Zeus sintió la tentación de salvarlo, pero Hera le recordó que incluso los héroes eran mortales.</p>
+<!-- CLIENTES -->
 
-      </article>
-    </section>
+<section id="clientes" class="seccion activa">
 
-    <section id="curiosidades">
-      <h2>Curiosidades</h2>
-      <ul>
-        <li>La guerra duró 10 años.</li>
-        <li>El caballo de Troya fue una trampa que llevó a la caída de la ciudad.</li>
-        <li>La historia es contada por Homero en la Ilíada y la Odisea.</li>
-      </ul>
-    </section>
+<h2>🍽️ Nuestro menú</h2>
+<p>Elegí tus comidas favoritas y realizá tu pedido.</p>
 
-    <footer>
-      <p>EZEQUIIEL APAZ EPS en Informatica articulando con PLG - 2025</p>
-    </footer>
-  </div>
+<br>
+
+<div class="menu" id="menu"></div>
+
+<div class="carrito">
+    <h2>🛒 Tu pedido</h2>
+
+    <input type="text" id="nombre"
+    placeholder="Tu nombre">
+
+    <div id="carrito">
+        <p class="vacio">Todavía no agregaste productos.</p>
+    </div>
+
+    <div class="total" id="total">
+        Total: $0
+    </div>
+
+    <button class="enviar" onclick="realizarPedido()">
+        CONFIRMAR PEDIDO
+    </button>
+</div>
+
+</section>
+
+<!-- COCINA -->
+
+<section id="cocina" class="seccion">
+
+<h2>👨‍🍳 Panel de cocina</h2>
+<p>Aquí aparecen los pedidos que los clientes realizan.</p>
+
+<div id="pedidosCocina"></div>
+
+</section>
+
+<!-- ATENCION -->
+
+<section id="atencion" class="seccion">
+
+<h2>🧾 Panel de atención y caja</h2>
+<p>Controlá los pedidos y los pagos de los clientes.</p>
+
+<div id="pedidosAtencion"></div>
+
+</section>
+
+<footer>
+    <p>© 2026 Sabor Casero - Restaurante</p>
+</footer>
+
+<script>
+
+// PRODUCTOS DEL RESTAURANTE
+
+const productos = [
+    {id:1, nombre:"Hamburguesa completa", precio:8500, emoji:"🍔"},
+    {id:2, nombre:"Pizza muzzarella", precio:12000, emoji:"🍕"},
+    {id:3, nombre:"Milanesa con papas", precio:10500, emoji:"🍟"},
+    {id:4, nombre:"Empanadas x 3", precio:6000, emoji:"🥟"},
+    {id:5, nombre:"Pancho completo", precio:4500, emoji:"🌭"},
+    {id:6, nombre:"Ensalada", precio:5500, emoji:"🥗"},
+    {id:7, nombre:"Gaseosa", precio:2500, emoji:"🥤"},
+    {id:8, nombre:"Agua mineral", precio:1800, emoji:"💧"}
+];
+
+let carrito = [];
+
+let pedidos = JSON.parse(
+    localStorage.getItem("pedidosRestaurante") || "[]"
+);
+
+function guardar() {
+    localStorage.setItem(
+        "pedidosRestaurante",
+        JSON.stringify(pedidos)
+    );
+}
+
+// MOSTRAR MENU
+
+function mostrarMenu() {
+
+    const menu = document.getElementById("menu");
+
+    menu.innerHTML = productos.map(p => `
+        <div class="producto">
+            <div class="emoji">${p.emoji}</div>
+            <h3>${p.nombre}</h3>
+            <div class="precio">
+                $${p.precio.toLocaleString("es-AR")}
+            </div>
+            <button class="agregar"
+                onclick="agregar(${p.id})">
+                AGREGAR AL PEDIDO
+            </button>
+        </div>
+    `).join("");
+}
+
+// AGREGAR PRODUCTOS
+
+function agregar(id) {
+
+    const producto = productos.find(p => p.id === id);
+
+    const existente = carrito.find(p => p.id === id);
+
+    if(existente) {
+        existente.cantidad++;
+    } else {
+        carrito.push({
+            ...producto,
+            cantidad: 1
+        });
+    }
+
+    mostrarCarrito();
+}
+
+// MOSTRAR CARRITO
+
+function mostrarCarrito() {
+
+    const contenedor = document.getElementById("carrito");
+
+    if(carrito.length === 0) {
+        contenedor.innerHTML =
+            '<p class="vacio">Todavía no agregaste productos.</p>';
+    } else {
+
+        contenedor.innerHTML = carrito.map(p => `
+            <div class="item">
+                <span>
+                    ${p.emoji} ${p.nombre} x ${p.cantidad}
+                </span>
+                <span>
+                    $${(p.precio*p.cantidad).toLocaleString("es-AR")}
+                </span>
+                <button onclick="quitar(${p.id})">❌</button>
+            </div>
+        `).join("");
+    }
+
+    const total = carrito.reduce(
+        (s,p) => s + p.precio*p.cantidad, 0
+    );
+
+    document.getElementById("total").innerText =
+        "Total: $" + total.toLocaleString("es-AR");
+}
+
+// QUITAR PRODUCTOS
+
+function quitar(id) {
+
+    const producto = carrito.find(p => p.id === id);
+
+    if(producto.cantidad > 1) {
+        producto.cantidad--;
+    } else {
+        carrito = carrito.filter(p => p.id !== id);
+    }
+
+    mostrarCarrito();
+}
+
+// CREAR PEDIDO
+
+function realizarPedido() {
+
+    const nombre = document.getElementById("nombre").value.trim();
+
+    if(nombre === "") {
+        alert("Ingresá tu nombre.");
+        return;
+    }
+
+    if(carrito.length === 0) {
+        alert("Agregá algún producto.");
+        return;
+    }
+
+    const total = carrito.reduce(
+        (s,p) => s + p.precio*p.cantidad, 0
+    );
+
+    const pedido = {
+        numero: Date.now(),
+        nombre: nombre,
+        productos: [...carrito],
+        total: total,
+        estado: "Pendiente",
+        pago: "Pendiente",
+        fecha: new Date().toLocaleTimeString("es-AR")
+    };
+
+    pedidos.push(pedido);
+
+    guardar();
+
+    alert("¡Pedido enviado correctamente a cocina!");
+
+    carrito = [];
+
+    document.getElementById("nombre").value = "";
+
+    mostrarCarrito();
+    mostrarPedidos();
+}
+
+// CAMBIAR SECCIONES
+
+function mostrar(id) {
+
+    document.querySelectorAll(".seccion").forEach(s => {
+        s.classList.remove("activa");
+    });
+
+    document.getElementById(id).classList.add("activa");
+
+    mostrarPedidos();
+}
+
+// PANEL DE COCINA
+
+function mostrarPedidos() {
+
+    const cocina = document.getElementById("pedidosCocina");
+
+    const atencion = document.getElementById("pedidosAtencion");
+
+    const pendientes = pedidos.filter(
+        p => p.estado !== "Entregado"
+    );
+
+    if(pendientes.length === 0) {
+        cocina.innerHTML =
+            '<p class="vacio">No hay pedidos pendientes.</p>';
+    } else {
+
+        cocina.innerHTML = pendientes.map(p => `
+
+            <div class="pedido">
+
+                <h3>Pedido #${p.numero.toString().slice(-5)}</h3>
+
+                <p><b>Cliente:</b> ${p.nombre}</p>
+
+                <p><b>Hora:</b> ${p.fecha}</p>
+
+                <h4>Productos:</h4>
+
+                ${p.productos.map(prod => `
+                    <p>
+                        ${prod.emoji}
+                        ${prod.nombre} x ${prod.cantidad}
+                    </p>
+                `).join("")}
+
+                <span class="estado">${p.estado}</span>
+
+                <div class="acciones">
+                    ${p.estado === "Pendiente" ? `
+                        <button onclick="cambiarEstado(${p.numero}, 'Preparando')">
+                            Comenzar preparación
+                        </button>
+                    ` : ""}
+
+                    ${p.estado === "Preparando" ? `
+                        <button onclick="cambiarEstado(${p.numero}, 'Listo')">
+                            Marcar como listo
+                        </button>
+                    ` : ""}
+
+                </div>
+
+            </div>
+
+        `).join("");
+    }
+
+    // PANEL DE ATENCION
+
+    if(pedidos.length === 0) {
+
+        atencion.innerHTML =
+            '<p class="vacio">Todavía no hay pedidos.</p>';
+
+    } else {
+
+        atencion.innerHTML = [...pedidos].reverse().map(p => `
+
+            <div class="pedido">
+
+                <h3>Pedido #${p.numero.toString().slice(-5)}</h3>
+
+                <p><b>Cliente:</b> ${p.nombre}</p>
+
+                <p><b>Estado:</b> ${p.estado}</p>
+
+                <p><b>Pago:</b> ${p.pago}</p>
+
+                <p><b>Total:</b>
+                    $${p.total.toLocaleString("es-AR")}
+                </p>
+
+                <span class="estado">${p.estado}</span>
+
+                <div class="acciones">
+
+                    ${p.estado === "Listo" ? `
+                        <button onclick="cambiarEstado(${p.numero}, 'Entregado')">
+                            Entregar pedido
+                        </button>
+                    ` : ""}
+
+                    ${p.pago === "Pendiente" ? `
+                        <button onclick="marcarPago(${p.numero})">
+                            Registrar pago
+                        </button>
+                    ` : ""}
+
+                </div>
+
+            </div>
+
+        `).join("");
+    }
+}
+
+// CAMBIAR ESTADO DEL PEDIDO
+
+function cambiarEstado(numero, estado) {
+
+    const pedido = pedidos.find(p => p.numero === numero);
+
+    if(pedido) {
+        pedido.estado = estado;
+        guardar();
+        mostrarPedidos();
+    }
+}
+
+// REGISTRAR PAGO
+
+function marcarPago(numero) {
+
+    const pedido = pedidos.find(p => p.numero === numero);
+
+    if(pedido) {
+        pedido.pago = "Pagado";
+        guardar();
+        mostrarPedidos();
+    }
+}
+
+// ACTUALIZAR SI OTRA PESTAÑA CAMBIA LOS PEDIDOS
+
+window.addEventListener("storage", function(e) {
+
+    if(e.key === "pedidosRestaurante") {
+        pedidos = JSON.parse(e.newValue || "[]");
+        mostrarPedidos();
+    }
+
+});
+
+// INICIAR
+
+mostrarMenu();
+mostrarCarrito();
+mostrarPedidos();
+
+</script>
+
 </body>
 </html>
